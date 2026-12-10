@@ -1,0 +1,25 @@
+{
+  "id": "./odak.html",
+  "name": "Odak — Kişisel çalışma alanı",
+  "short_name": "Odak",
+  "lang": "tr",
+  "start_url": "./odak.html",
+  "scope": "./odak.html",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#6152c7",
+  "icons": [
+    {
+      "src": "./odak-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./odak-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
